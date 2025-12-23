@@ -1,0 +1,73 @@
+{
+  "basicConstraints": 70,
+  "criticalExtensionOIDs": [
+    "consectetur",
+    "molestie",
+    "at"
+  ],
+  "extendedKeyUsage": [
+    "felis",
+    "ut",
+    "consectetur"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "eget"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Aletha",
+      "type": 23
+    }
+  ],
+  "issuerDN": {
+    "commonName": "tempor",
+    "name": "Chet"
+  },
+  "issuerUniqueID": [
+    true,
+    false,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Clayton"
+  },
+  "keyUsage": [
+    true,
+    true
+  ],
+  "name": "Calvin",
+  "nonCriticalExtensionOIDs": [
+    "at",
+    "molestie"
+  ],
+  "publicKey": {
+    "algorithm": "lectus",
+    "modulus": 89,
+    "params": 2,
+    "publicKey": "a"
+  },
+  "serialNumber": 7,
+  "serialNumberObject": {
+    "serialNumber": 31
+  },
+  "sigAlgName": "Pellentesque",
+  "sigAlgOID": "eros",
+  "subjectAlternativeNames": [
+    {
+      "name": "Ammie",
+      "type": 39
+    }
+  ],
+  "subjectDN": {
+    "commonName": "consectetur",
+    "name": "Christian"
+  },
+  "subjectX500Principal": {
+    "name": "Cole"
+  },
+  "type": "dictum",
+  "version": 31
+}

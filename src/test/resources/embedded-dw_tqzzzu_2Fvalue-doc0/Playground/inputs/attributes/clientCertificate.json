@@ -1,0 +1,72 @@
+{
+  "basicConstraints": 50,
+  "criticalExtensionOIDs": [
+    "elit",
+    "libero"
+  ],
+  "extendedKeyUsage": [
+    "dictum",
+    "sit",
+    "nunc"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "amet"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Alene",
+      "type": 93
+    }
+  ],
+  "issuerDN": {
+    "commonName": "adipiscing",
+    "name": "Clifford"
+  },
+  "issuerUniqueID": [
+    false,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Aimee"
+  },
+  "keyUsage": [
+    false,
+    true,
+    true
+  ],
+  "name": "Christopher",
+  "nonCriticalExtensionOIDs": [
+    "nunc",
+    "ipsum"
+  ],
+  "publicKey": {
+    "algorithm": "Lorem",
+    "modulus": 55,
+    "params": 85,
+    "publicKey": "molestie"
+  },
+  "serialNumber": 88,
+  "serialNumberObject": {
+    "serialNumber": 34
+  },
+  "sigAlgName": "felis",
+  "sigAlgOID": "dui",
+  "subjectAlternativeNames": [
+    {
+      "name": "Alecia",
+      "type": 77
+    }
+  ],
+  "subjectDN": {
+    "commonName": "Nunc",
+    "name": "Burt"
+  },
+  "subjectX500Principal": {
+    "name": "Clifford"
+  },
+  "type": "dictum",
+  "version": 54
+}

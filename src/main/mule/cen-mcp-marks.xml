@@ -1,0 +1,122 @@
+<mule xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation" xmlns:http="http://www.mulesoft.org/schema/mule/http" xmlns:mcp="http://www.mulesoft.org/schema/mule/mcp" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ee="http://www.mulesoft.org/schema/mule/ee/core" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd  http://www.mulesoft.org/schema/mule/mcp http://www.mulesoft.org/schema/mule/mcp/current/mule-mcp.xsd  http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd
+	http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd">
+    <http:listener-config name="Listener-config">
+        <http:listener-connection host="0.0.0.0" port="8086"></http:listener-connection>
+    </http:listener-config>
+    <mcp:server-config name="Server" serverName="mule-mcp-server" serverVersion="1.0.0">
+        <mcp:sse-server-connection listenerConfig="Listener-config"></mcp:sse-server-connection>
+    </mcp:server-config>
+    <flow name="cen-mcp-marks-flow">
+        <mcp:tool-listener name="get_marks" config-ref="Server">
+            <mcp:description><![CDATA[Get Marks by students roll number]]></mcp:description>
+            <mcp:parameters-schema><![CDATA[{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"type": "object",
+	"properties": {
+		"rollNo": { "type": "string", "description": "Student rollNo" }
+	},
+	"required": ["rollNo"]
+}]]></mcp:parameters-schema>
+            <mcp:responses>
+                <mcp:text-tool-response-content text="#[payload.^raw]"/>
+            </mcp:responses>
+        </mcp:tool-listener>
+        <set-variable value="#[payload.rollNo]" variableName="rollNo" doc:name="Set variable" doc:id="tqzzzu" />
+        <logger doc:name="Logger" doc:id="pkegdx" message="Requested RollNo is: #[vars.rollNo]"/>
+        <ee:transform doc:name="Transform" doc:id="nwqxaa" >
+            <ee:message >
+                <ee:set-payload doc:name="Set payload" doc:id="wgalbb" ><![CDATA[%dw 2.0
+output application/json
+
+var stdMarks = [
+  {
+    "rollNo": "101",
+    "name": "Ayush",
+    "class": "9th",
+    "subjects": {
+      "math": "80",
+      "physics": "85",
+      "chemistry": "67"
+    }
+  },
+  {
+    "rollNo": "102",
+    "name": "Harshit",
+    "class": "9th",
+    "subjects": {
+      "math": "81",
+      "physics": "76",
+      "chemistry": "57"
+    }
+  },
+  {
+    "rollNo": "103",
+    "name": "Pradeep",
+    "class": "9th",
+    "subjects": {
+      "math": "51",
+      "physics": "66",
+      "chemistry": "67"
+    }
+  },
+  {
+    "rollNo": "104",
+    "name": "Pramod",
+    "class": "9th",
+    "subjects": {
+      "math": "71",
+      "physics": "76",
+      "chemistry": "77"
+    }
+  },
+  {
+    "rollNo": "105",
+    "name": "Sameer",
+    "class": "10th",
+    "subjects": {
+      "math": "80",
+      "physics": "85",
+      "chemistry": "67"
+    }
+  },
+  {
+    "rollNo": "106",
+    "name": "Vishal",
+    "class": "10th",
+    "subjects": {
+      "math": "81",
+      "physics": "76",
+      "chemistry": "57"
+    }
+  },
+  {
+    "rollNo": "107",
+    "name": "Gaurav",
+    "class": "10th",
+    "subjects": {
+      "math": "51",
+      "physics": "66",
+      "chemistry": "67"
+    }
+  },
+  {
+    "rollNo": "108",
+    "name": "Shyam",
+    "class": "10th",
+    "subjects": {
+      "math": "71",
+      "physics": "76",
+      "chemistry": "77"
+    }
+  }
+]
+---
+if(isEmpty(vars.rollNo)) "Please provide the Student roll number" 
+else if(isEmpty(stdMarks filter ($.rollNo == vars.rollNo))) "Requested Roll Number not found." 
+else (stdMarks filter ($.rollNo == vars.rollNo))]]></ee:set-payload>
+            </ee:message>
+        </ee:transform>
+        <logger doc:name="Logger" doc:id="rjshuk" message="Final Response Payload: #[paload.^raw]"/>
+    </flow>
+</mule>

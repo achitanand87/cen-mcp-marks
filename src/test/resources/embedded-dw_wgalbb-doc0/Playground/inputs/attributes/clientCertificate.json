@@ -1,0 +1,72 @@
+{
+  "basicConstraints": 99,
+  "criticalExtensionOIDs": [
+    "erat",
+    "lectus",
+    "dictum"
+  ],
+  "extendedKeyUsage": [
+    "sodales",
+    "Aliquam",
+    "ut"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "semper"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Clair",
+      "type": 62
+    }
+  ],
+  "issuerDN": {
+    "commonName": "amet",
+    "name": "Alona"
+  },
+  "issuerUniqueID": [
+    false,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Alethia"
+  },
+  "keyUsage": [
+    true,
+    true
+  ],
+  "name": "Ahmad",
+  "nonCriticalExtensionOIDs": [
+    "nibh",
+    "felis"
+  ],
+  "publicKey": {
+    "algorithm": "ipsum",
+    "modulus": 90,
+    "params": 57,
+    "publicKey": "nunc"
+  },
+  "serialNumber": 21,
+  "serialNumberObject": {
+    "serialNumber": 46
+  },
+  "sigAlgName": "Nunc",
+  "sigAlgOID": "molestie",
+  "subjectAlternativeNames": [
+    {
+      "name": "Alberto",
+      "type": 17
+    }
+  ],
+  "subjectDN": {
+    "commonName": "adipiscing",
+    "name": "Alva"
+  },
+  "subjectX500Principal": {
+    "name": "Cory"
+  },
+  "type": "sed",
+  "version": 74
+}

@@ -1,0 +1,74 @@
+{
+  "basicConstraints": 32,
+  "criticalExtensionOIDs": [
+    "pretium",
+    "Nam",
+    "ac"
+  ],
+  "extendedKeyUsage": [
+    "molestie",
+    "erat"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "lectus"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Alyse",
+      "type": 91
+    }
+  ],
+  "issuerDN": {
+    "commonName": "dolor",
+    "name": "Alison"
+  },
+  "issuerUniqueID": [
+    true,
+    false,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Alfred"
+  },
+  "keyUsage": [
+    false,
+    true,
+    true
+  ],
+  "name": "Amie",
+  "nonCriticalExtensionOIDs": [
+    "faucibus",
+    "viverra",
+    "lectus"
+  ],
+  "publicKey": {
+    "algorithm": "Pellentesque",
+    "modulus": 75,
+    "params": 32,
+    "publicKey": "ac"
+  },
+  "serialNumber": 53,
+  "serialNumberObject": {
+    "serialNumber": 59
+  },
+  "sigAlgName": "ac",
+  "sigAlgOID": "ut",
+  "subjectAlternativeNames": [
+    {
+      "name": "Carson",
+      "type": 62
+    }
+  ],
+  "subjectDN": {
+    "commonName": "In",
+    "name": "Chet"
+  },
+  "subjectX500Principal": {
+    "name": "Adrienne"
+  },
+  "type": "semper",
+  "version": 36
+}
